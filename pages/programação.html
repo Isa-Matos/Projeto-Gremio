@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/programação.css">
+    <title>Programação</title>
+</head>
+<body>
+    <header class="header">
+        <a href="https://wa.me/5511940416373?text=Ol%C3%A1!%20tenho%20duvidas%2Fsugest%C3%B5es%20sobre%20o%20Gr%C3%AAmio-2026" target="_blank">
+            <img class="icone-faleconosco" src="img/fale-conosco.png" alt="fale-conosco">
+        </a>
+        <div class="header-left"></div>
+
+        <div class="header-center">
+            <h1>Grêmio- Representando, conectando e trasformando estudantes.</h1>
+        </div>
+
+        <div class="header-right">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="projetos.html">Projetos/eventos</a></li>
+                    <li><a href="formulario.html">Formulário</a></li>
+                    <li><a href="programação.html">Programação do dia</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <img class="logo" src="img/logo.png" alt="logo"> 
+
+        <h2 class="reveal">Confira a <u class="gradiente-texto">programação do dia</u> e não fique perdido(a)!</h2>
+
+        <form id="scheduleForm" class="reveal">
+            <div class="form-group">
+                <select id="turma" required>
+                    <option value="" disabled selected>Turma</option>
+                    <option value="1A">1º A</option>
+                    <option value="2A">2º A</option>
+                    <option value="3A">3º A</option>
+                </select>
+
+                <select id="periodo" required>
+                    <option value="" disabled selected>Período</option>
+                    <option value="manha">Manhã</option>
+                </select>
+
+                <select id="dia" required>
+                    <option value="" disabled selected>Dia</option>
+                    <option value="segunda">Segunda</option>
+                    <option value="terca">Terça</option>
+                    <option value="quarta">Quarta</option>
+                    <option value="quinta">Quinta</option>
+                    <option value="sexta">Sexta</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-verificar">Verificar Programação</button>
+        </form>
+
+        <div id="resultado-container" class="reveal">
+            <img id="resultado" style="display:none; max-width: 100%; margin-top: 20px;" />
+            <div id="mensagem-erro" style="display:none; color: red; margin-top: 20px;">
+                Imagem não encontrada para essa combinação.
+            </div>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <p>Tem alguma duvida, ideia de projeto/evento? <a href="https://wa.me/5511940416373?text=Ol%C3%A1!%20tenho%20duvidas%2Fsugest%C3%B5es%20sobre%20o%20Gr%C3%AAmio-2026">FALE CONOSCO</a> ou <a href="formulario.html">PREENCHA O FORMULÁRIO</a></p> 
+        <p>|</p>
+        <p>© 2026 Grêmio Estudantil.  (Projeto educacional.)</p>
+    </footer>
+    
+    <script src="js/animation.js"></script>
+    <script src="js/prog.js"></script>
+</body>
+</html>
